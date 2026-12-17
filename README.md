@@ -2,7 +2,7 @@
 
 **Dot first. Escalate only the step that needs it.**
 
-A portable [Agent Skill](https://agentskills.io/specification) for getting project work done in OpenAI Dot without opening a separate Work or Codex task by default. It covers native helpers, narrow handoffs, model effort, reuse of context, and a simple quota check that distinguishes an unchanged meter from proof of zero use.
+A portable [Agent Skill](https://agentskills.io/specification) for getting project work done in OpenAI Dot without opening a separate Work or Codex task by default. It scales reasoning and verification with up to six native Dot helpers as tasks get harder. It also covers narrow Work/Codex handoffs and how to measure quota without mistaking an unchanged meter for proof of zero use.
 
 ## Use it
 
